@@ -482,4 +482,9 @@ function start() {
 
 if (require.main === module) start();
 
-module.exports = { app, init, start };
+/* 默认导出必须是可调用的请求处理函数：Vercel 会把根路径指向 /var/task/server.js。
+   Express 实例本身就是 (req, res) 处理器，附加的辅助方法避开 Express 自带的 app.init。 */
+module.exports = app;
+module.exports.app = app;
+module.exports.initServer = init;
+module.exports.start = start;
