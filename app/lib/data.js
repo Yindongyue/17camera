@@ -5,7 +5,7 @@ const path = require('path');
 const store = require('./store');
 
 const DATA_DIR = path.join(__dirname, '..', 'data');
-const STATE_DIR = process.env.TMPDIR || '/tmp';
+const STATE_DIR = process.env.STATE_DIR || process.env.TMPDIR || '/tmp';
 const STATE_FILE = path.join(STATE_DIR, 'yiqi-archive-state.json');
 
 function load(name) {

@@ -1,0 +1,9 @@
+node_modules
+npm-debug.log
+.git
+.gitignore
+.vercel
+.DS_Store
+*.zip
+api
+vercel.json
