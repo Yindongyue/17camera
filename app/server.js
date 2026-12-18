@@ -472,7 +472,7 @@ async function init() {
 }
 
 function start() {
-  return init().then(() => new Promise((resolve) => {
+  return ready.then(() => new Promise((resolve) => {
     app.listen(PORT, '0.0.0.0', () => {
       console.log(`yiqi archive listening on 0.0.0.0:${PORT}`);
       resolve();
@@ -480,11 +480,13 @@ function start() {
   }));
 }
 
+/* 冷启动即初始化存储。Vercel 会把根路径直接交给本文件，不能只依赖 start()。 */
+const ready = init();
+
 if (require.main === module) start();
 
 /* 默认导出必须是可调用的请求处理函数：Vercel 会把根路径指向 /var/task/server.js。
-   Express 实例本身就是 (req, res) 处理器，附加的辅助方法避开 Express 自带的 app.init。 */
+   Express 实例本身就是 (req, res) 处理器，附加属性避开 Express 自带的 app.init。 */
 module.exports = app;
-module.exports.app = app;
+module.exports.ready = ready;
 module.exports.initServer = init;
-module.exports.start = start;
