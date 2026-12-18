@@ -457,7 +457,7 @@ app.use((err, req, res, next) => {
   res.status(500).render('pages/error', { title: '出错了', code: 500, message: '服务暂时不可用，请稍后再试。' });
 });
 
-async function start() {
+async function init() {
   try {
     const persisted = await store.init();
     if (persisted) {
@@ -469,9 +469,17 @@ async function start() {
   } catch (e) {
     console.error('database init failed, falling back to ephemeral storage:', e.message);
   }
-  app.listen(PORT, '0.0.0.0', () => {
-    console.log(`yiqi archive listening on 0.0.0.0:${PORT}`);
-  });
 }
 
-start();
+function start() {
+  return init().then(() => new Promise((resolve) => {
+    app.listen(PORT, '0.0.0.0', () => {
+      console.log(`yiqi archive listening on 0.0.0.0:${PORT}`);
+      resolve();
+    });
+  }));
+}
+
+if (require.main === module) start();
+
+module.exports = { app, init, start };
