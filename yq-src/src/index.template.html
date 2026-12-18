@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{C_META_TITLE}}</title>
+<meta name="description" content="{{C_META_DESC}}">
+<meta property="og:title" content="逸憩">
+<meta property="og:description" content="一部关于迁徙、婚姻、谋生与告别的长篇自述。8.8 万字 · 61 篇 · 免费试读 6 篇。">
+<meta property="og:type" content="book">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="home">
+
+<header class="site-head">
+  <a class="brand" href="#top"><i>憩</i>逸憩</a>
+  <nav class="site-nav">
+    <a href="#about">作品概况</a>
+    <a href="#outline">目录大纲</a>
+    <a href="#read">免费试读</a>
+    <a href="#scenes">影像</a>
+    <a href="#film">序言短片</a>
+    <a href="#collab">改编合作</a>
+  </nav>
+</header>
+
+<section class="hero" id="top">
+  <img class="hero-bg" src="{{IMG_HERO}}" alt="黄昏山坡上背着相机与三脚架的身影">
+  <div class="hero-veil"></div>
+  <div class="hero-inner">
+    <div class="hero-eyebrow">A Long-form Memoir</div>
+    <h1 class="hero-title">逸憩</h1>
+    <p class="hero-sub">{{C_HERO_SUB}}</p>
+    <div class="hero-meta">
+      <span>8.8 万字</span>
+      <span>五卷 · {{CHAPTER_COUNT}} 篇</span>
+      <span>跨越二十余年</span>
+      <span>免费试读 6 篇</span>
+    </div>
+    <div class="hero-actions">
+      <a class="btn is-solid" href="#read">开始试读</a>
+      <a class="btn" href="#collab">洽谈合作</a>
+    </div>
+  </div>
+  <div class="hero-scroll">SCROLL</div>
+</section>
+
+<main>
+
+  <!-- 壹 · 作品概况 -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <span class="sec-mark">壹</span>
+        <h2 class="sec-title">作品概况</h2>
+        <span class="sec-note">长篇非虚构 / 生活流 / 第一人称</span>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-body" data-reveal>
+          <p>{{C_ABOUT_P1}}</p>
+          <p>{{C_ABOUT_P2}}</p>
+          <p>{{C_ABOUT_P3}}</p>
+          <blockquote class="pullquote">
+            {{C_ABOUT_QUOTE}}
+            <span>{{C_ABOUT_QUOTE_SRC}}</span>
+          </blockquote>
+        </div>
+
+        <aside data-reveal>
+          <div class="stats">
+            <div class="stat"><b>{{TOTAL_CHARS}}</b><small>正文汉字</small></div>
+            <div class="stat"><b>{{CHAPTER_COUNT}}</b><small>篇章</small></div>
+            <div class="stat"><b>五卷</b><small>结构</small></div>
+            <div class="stat"><b>6</b><small>篇免费试读</small></div>
+          </div>
+          <div class="feats">
+            <div class="feat"><i></i><div><h4>{{C_FEAT1_T}}</h4><p>{{C_FEAT1_P}}</p></div></div>
+            <div class="feat"><i></i><div><h4>{{C_FEAT2_T}}</h4><p>{{C_FEAT2_P}}</p></div></div>
+            <div class="feat"><i></i><div><h4>{{C_FEAT3_T}}</h4><p>{{C_FEAT3_P}}</p></div></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 贰 · 目录大纲 -->
+  <section class="section" id="outline">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <span class="sec-mark">贰</span>
+        <h2 class="sec-title">目录大纲</h2>
+        <span class="sec-note">{{C_OUTLINE_NOTE}}</span>
+      </div>
+      <p class="sec-lead" data-reveal>{{C_OUTLINE_LEAD}}</p>
+      <div class="toc" data-reveal>
+        {{TOC}}
+      </div>
+    </div>
+  </section>
+
+  <!-- 叁 · 免费试读 -->
+  <section class="section" id="read">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <span class="sec-mark">叁</span>
+        <h2 class="sec-title">免费试读</h2>
+        <span class="sec-note">{{C_READ_NOTE}}</span>
+      </div>
+      <p class="sec-lead" data-reveal>{{C_READ_LEAD}}</p>
+      <div class="read-grid" data-reveal>
+        {{READ_CARDS}}
+      </div>
+    </div>
+  </section>
+
+  <!-- 肆 · 影像 -->
+  <section class="section section-projector" id="scenes">
+    <div class="wrap" data-reveal>
+      <div class="sec-head">
+        <span class="sec-mark">肆</span>
+        <h2 class="sec-title">{{C_SCENES_TITLE}}</h2>
+      </div>
+    </div>
+
+    <div class="projector" data-projector>
+      <div class="pj-body" data-reveal>
+        <span class="pj-lens" aria-hidden="true"></span>
+        <div class="pj-stage">
+          <div class="pj-viewport">
+            <div class="pj-track">
+{{SLIDES}}
+            </div>
+          </div>
+          <div class="pj-bar">
+            <button class="pj-btn" type="button" data-pj="prev" aria-label="上一张">‹</button>
+            <span class="pj-count"><b data-pj-now>01</b> / <span data-pj-total>01</span></span>
+            <button class="pj-btn" type="button" data-pj="next" aria-label="下一张">›</button>
+            <button class="pj-btn pj-play" type="button" data-pj="play" aria-label="自动放映">▶</button>
+            <button class="pj-btn" type="button" data-pj="zoom" aria-label="放大查看">⤢</button>
+          </div>
+          <p class="pj-caption" data-pj-caption></p>
+        </div>
+      </div>
+
+      <div class="pj-tray" data-reveal>
+        <span class="pj-tray-label">片盒</span>
+        <div class="pj-tray-strip">{{TRAY}}</div>
+      </div>
+    </div>
+
+    <div class="wrap">{{PHOTO_INDEX}}</div>
+  </section>
+  <section class="section" id="film">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <span class="sec-mark">伍</span>
+        <h2 class="sec-title">序言 AI 短片</h2>
+        <span class="sec-note">{{C_FILM_NOTE}}</span>
+      </div>
+      <div class="film-grid">
+        <div class="film-copy" data-reveal>
+          <p class="sec-lead">{{C_FILM_LEAD}}</p>
+          <ul class="film-facts">
+            <li>{{C_FILM_F1}}</li>
+            <li>{{C_FILM_F2}}</li>
+            <li>{{C_FILM_F3}}</li>
+          </ul>
+          <p class="film-note">{{C_FILM_NOTE2}}</p>
+        </div>
+        <figure class="film-frame" data-reveal>
+          <video controls playsinline preload="metadata" poster="assets/img/prologue-poster.jpg" src="assets/video/prologue.mp4"></video>
+          <figcaption>
+            {{C_FILM_CAPTION}}<br>
+            <a href="https://www.douyin.com/video/7705720233247460608" target="_blank" rel="noopener">在抖音打开原帖</a>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 陆 · 改编合作 -->
+  <section class="section" id="collab">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <span class="sec-mark">陆</span>
+        <h2 class="sec-title">影视与 AI 改编合作</h2>
+        <span class="sec-note">{{C_COLLAB_NOTE}}</span>
+      </div>
+      <p class="collab-lead" data-reveal>{{C_COLLAB_LEAD}}</p>
+
+      <div class="collab-grid" data-reveal>
+        <div class="collab-card">
+          <span class="idx">01</span>
+          <h3>{{C_C1_T}}</h3>
+          <p>{{C_C1_P}}</p>
+        </div>
+        <div class="collab-card">
+          <span class="idx">02</span>
+          <h3>{{C_C2_T}}</h3>
+          <p>{{C_C2_P}}</p>
+        </div>
+        <div class="collab-card">
+          <span class="idx">03</span>
+          <h3>{{C_C3_T}}</h3>
+          <p>{{C_C3_P}}</p>
+        </div>
+      </div>
+
+      <div class="progress" data-reveal>
+        <div class="pitem"><b>{{C_P1_B}}</b><h4>{{C_P1_T}}</h4><p>{{C_P1_D}}</p></div>
+        <div class="pitem"><b>{{C_P2_B}}</b><h4>{{C_P2_T}}</h4><p>{{C_P2_D}}</p></div>
+        <div class="pitem"><b>{{C_P3_B}}</b><h4>{{C_P3_T}}</h4><p>{{C_P3_D}}</p></div>
+        <div class="pitem"><b>{{C_P4_B}}</b><h4>{{C_P4_T}}</h4><p>{{C_P4_D}}</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 陆 · 作者 -->
+  <section class="section" id="author">
+    <div class="wrap">
+      <div class="sec-head" data-reveal>
+        <span class="sec-mark">柒</span>
+        <h2 class="sec-title">关于作者</h2>
+      </div>
+      <div class="author">
+        <div data-reveal>
+          <h3 class="author-name">{{C_AUTHOR_NAME}}</h3>
+          <p class="author-alias">{{C_AUTHOR_ALIAS}}</p>
+          <span class="seal">逸憩</span>
+        </div>
+        <div class="author-body" data-reveal>
+          <p>{{C_AUTHOR_P1}}</p>
+          <p>{{C_AUTHOR_P2}}</p>
+          <p>{{C_AUTHOR_P3}}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section class="contact" id="contact">
+  <div class="contact-inner">
+    <div class="contact-copy">
+      <span class="sec-mark">洽谈</span>
+      <h2>{{C_CONTACT_TITLE}}</h2>
+      <p>{{C_CONTACT_DESC}}</p>
+      <div class="contact-actions">
+        <a class="btn is-solid" href="mailto:205148@qq.com?subject=%E3%80%8A%E9%80%B8%E6%86%A9%E3%80%8B%E6%94%B9%E7%BC%96%E5%90%88%E4%BD%9C">邮件洽谈</a>
+        <a class="btn" href="#read">先读六篇试读</a>
+      </div>
+      <div class="contact-mail">{{C_CONTACT_MAIL}}</div>
+      <div class="contact-tags">
+        <span>影视改编</span><span>AI 影像</span><span>联合出品</span><span>版权授权</span>
+      </div>
+    </div>
+    <figure class="qr-card">
+      <img src="assets/img/wechat.png" alt="微信二维码">
+      <figcaption>微信扫码 · 洽谈《逸憩》改编合作</figcaption>
+    </figure>
+  </div>
+</section>
+
+<footer class="site-foot">
+  <div class="wrap foot-inner">
+    <div class="foot-brand">{{C_FOOT_BRAND}}</div>
+    <div class="foot-note">
+      {{C_FOOT_NOTE1}}<br>
+      {{C_FOOT_NOTE2}}
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lb-btn lb-close" id="lbClose" aria-label="关闭">×</button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="上一张">‹</button>
+  <figure class="lb-stage">
+    <img id="lbImg" alt="">
+    <figcaption id="lbCaption"></figcaption>
+  </figure>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="下一张">›</button>
+</div>
+
+<script src="assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{TITLE}} · 逸憩相册</title>
+<meta name="description" content="{{ALBUM_DESC}}">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body class="album-page">
+
+<header class="album-top">
+  <a class="album-back" href="../index.html">← 逸憩</a>
+  <span class="album-top-name">{{TITLE}}</span>
+</header>
+
+<main class="album-main">
+  <section class="album-intro" data-reveal>
+    <span class="album-eyebrow">相册 {{NO}} / {{TOTAL_ALBUMS}}</span>
+    <h1>{{TITLE}}</h1>
+    <p>{{ALBUM_DESC}}</p>
+    <div class="album-meta-line">
+      <span>{{COUNT}} 张照片</span>
+      <span>点击照片放大 · ← → 切换 · Esc 关闭</span>
+    </div>
+  </section>
+
+  <div class="album-grid" data-gallery>
+{{ITEMS}}
+  </div>
+
+  <nav class="album-pager">
+    {{PREV}}
+    {{NEXT}}
+  </nav>
+</main>
+
+<footer class="album-foot">
+  <a href="../index.html">返回《逸憩》</a>
+  <span>© 逸憩 · 照片版权归作者所有</span>
+</footer>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lb-btn lb-close" id="lbClose" aria-label="关闭">×</button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="上一张">‹</button>
+  <figure class="lb-stage">
+    <img id="lbImg" alt="">
+    <figcaption id="lbCaption"></figcaption>
+  </figure>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="下一张">›</button>
+</div>
+
+<script src="../assets/site.js"></script>
+</body>
+</html>
